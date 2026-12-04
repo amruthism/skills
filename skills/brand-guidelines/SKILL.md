@@ -1,6 +1,6 @@
 ---
-name: brand-guidelines
-description: Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.
+name: SENZU XLR8-brand
+description: Apply SENZU XLR8's brand (colours, fonts, tone, words) to any post, document, email or design for SENZU XLR8, the integrated gym management platform.
 license: Complete terms in LICENSE.txt
 ---
 
@@ -18,10 +18,10 @@ To access Anthropic's official brand identity and style resources, use this skil
 
 **Main Colors:**
 
-- Dark: `#141413` - Primary text and dark backgrounds
-- Light: `#faf9f5` - Light backgrounds and text on dark
-- Mid Gray: `#b0aea5` - Secondary elements
-- Light Gray: `#e8e6dc` - Subtle backgrounds
+- Mint Teal: `#49C5B6` - Primary text and dark backgrounds
+- Brunswick Green: `#015048` - Light backgrounds and text on dark
+- Snow White: `#FBFAFA` - Secondary elements
+-Jet Black: `#000000` - Subtle backgrounds
 
 **Accent Colors:**
 
@@ -31,23 +31,23 @@ To access Anthropic's official brand identity and style resources, use this skil
 
 ### Typography
 
-- **Headings**: Poppins (with Arial fallback)
-- **Body Text**: Lora (with Georgia fallback)
+- **Headings**: Share Tech Mono
+- **Body Text**: Rozha One
 - **Note**: Fonts should be pre-installed in your environment for best results
 
 ## Features
 
 ### Smart Font Application
 
-- Applies Poppins font to headings (24pt and larger)
-- Applies Lora font to body text
+- Applies Share Tech Mono font to headings (24pt and larger)
+- Applies Rozha One font to body text
 - Automatically falls back to Arial/Georgia if custom fonts unavailable
 - Preserves readability across all systems
 
 ### Text Styling
 
-- Headings (24pt+): Poppins font
-- Body text: Lora font
+- Headings (24pt+): Share Tech Mono font
+- Body text: Rozha One font
 - Smart color selection based on background
 - Preserves text hierarchy and formatting
 
